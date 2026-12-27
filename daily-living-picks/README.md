@@ -1,6 +1,6 @@
 # 日常選物誌｜Everyday Select
 
-繁體中文靜態生活選物網站，部署於既有 GitHub Pages repository 的 `daily-living-picks/` 子路徑。
+繁體中文靜態生活選物網站，部署於 Cloudflare Pages，靜態原始檔保存在 GitHub repository 的 `daily-living-picks/` 子路徑。
 
 ## 本機預覽
 
@@ -20,7 +20,7 @@
 
 每頁有獨立標題、描述、canonical 和 Open Graph 資訊；首頁使用 WebSite 結構化資料，指南使用 Article 結構化資料。沒有商品價格、評分、庫存或 Product schema，直到有可查證的商品來源為止。
 
-網站放在既有 Pages repository 的子資料夾，因此 `/robots.txt` 必須在 repository root 管理；本專案不建立會被忽略的子目錄 robots.txt。可在 Google Search Console 提交 `https://s990827.github.io/daily-living-picks/sitemap.xml`。
+網站放在既有 Pages repository 的子資料夾，因此 `/robots.txt` 必須在 repository root 管理；本專案不建立會被忽略的子目錄 robots.txt。可在 Google Search Console 提交 `https://daily-living-picks.pages.dev/sitemap.xml`。
 
 新增任何聯盟連結時，需在推薦附近標示分潤關係，並為連結加入 `rel="sponsored"`。商品規格、價格、庫存、優惠和通路條件應記錄查核日期並定期更新。蝦皮獎勵率、活動和可分潤品類可能變動，禁止將短期條件寫成固定承諾。
 
