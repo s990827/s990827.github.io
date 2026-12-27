@@ -1,16 +1,29 @@
 # 日常選物誌｜Everyday Select
 
-繁體中文靜態網站，可直接部署至 GitHub Pages 或其他靜態網站代管服務。
+繁體中文靜態生活選物網站，部署於既有 GitHub Pages repository 的 `daily-living-picks/` 子路徑。
 
 ## 本機預覽
 
-直接用瀏覽器開啟 `index.html` 即可。網站沒有建置步驟或套件依賴；Google Fonts 只用於字體呈現，離線時會回退至系統字體。
+直接用瀏覽器開啟 `index.html`。網站沒有建置步驟或套件依賴。Google Fonts 用於字體呈現，圖片為網站主視覺，不代表任何實際販售商品。
 
-## 網站內容
+## 網站檔案
 
-- `index.html`：首頁內容與網站導覽
-- `styles.css`：響應式版面、色彩與插畫
-- `script.js`：行動版導覽選單
+- `index.html`：網站首頁、選物原則與分類入口
+- `home-living.html`、`daily-essentials.html`、`slow-moments.html`：三篇繁體中文選購指南
+- `affiliate-disclosure.html`：分潤揭露與編輯原則
+- `privacy.html`：目前功能的隱私說明
+- `styles.css`、`script.js`：響應式呈現與行動版導覽
+- `sitemap.xml`：網站頁面清單
+- `hero-lifestyle.png`：原創編輯主視覺
 
-目前網站介紹選物誌的方向並呈現三個生活分類。具體商品、評測資訊和購買連結尚未提供，因此沒有加入未查證的商品主張或虛構連結。
+## SEO 與維護
 
+每頁有獨立標題、描述、canonical 和 Open Graph 資訊；首頁使用 WebSite 結構化資料，指南使用 Article 結構化資料。沒有商品價格、評分、庫存或 Product schema，直到有可查證的商品來源為止。
+
+網站放在既有 Pages repository 的子資料夾，因此 `/robots.txt` 必須在 repository root 管理；本專案不建立會被忽略的子目錄 robots.txt。可在 Google Search Console 提交 `https://s990827.github.io/daily-living-picks/sitemap.xml`。
+
+新增任何聯盟連結時，需在推薦附近標示分潤關係，並為連結加入 `rel="sponsored"`。商品規格、價格、庫存、優惠和通路條件應記錄查核日期並定期更新。蝦皮獎勵率、活動和可分潤品類可能變動，禁止將短期條件寫成固定承諾。
+
+## 尚待取得的營運資料
+
+目前沒有酷澎／蝦皮的個人推廣連結、已核准帳戶資訊、實際商品候選清單或可使用的商品圖片。公開商品推薦和轉換 CTA 應在取得這些資料後再加入，避免無效連結與未查證商品資訊。

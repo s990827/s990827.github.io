@@ -15,4 +15,3 @@ mobileNav.addEventListener('click', (event) => {
     mobileNav.hidden = true;
   }
 });
-
