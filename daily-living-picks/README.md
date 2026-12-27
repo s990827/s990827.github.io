@@ -20,7 +20,7 @@
 
 每頁有獨立標題、描述、canonical 和 Open Graph 資訊；首頁使用 WebSite 結構化資料，指南使用 Article 結構化資料。沒有商品價格、評分、庫存或 Product schema，直到有可查證的商品來源為止。
 
-網站放在既有 Pages repository 的子資料夾，因此 `/robots.txt` 必須在 repository root 管理；本專案不建立會被忽略的子目錄 robots.txt。可在 Google Search Console 提交 `https://daily-living-picks.pages.dev/sitemap.xml`。
+Cloudflare 上傳目錄為 `daily-living-picks/`，因此本目錄的 `robots.txt` 位於公開網站根目錄，允許搜尋引擎爬取並指向 sitemap。頁面 canonical 與 sitemap 採 Cloudflare 的無副檔名網址；三篇指南附有 BreadcrumbList，404.html 防止不存在的網址回傳首頁。可在 Google Search Console 提交 `https://daily-living-picks.pages.dev/sitemap.xml`。
 
 新增任何聯盟連結時，需在推薦附近標示分潤關係，並為連結加入 `rel="sponsored"`。商品規格、價格、庫存、優惠和通路條件應記錄查核日期並定期更新。蝦皮獎勵率、活動和可分潤品類可能變動，禁止將短期條件寫成固定承諾。
 
